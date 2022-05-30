@@ -4,9 +4,13 @@
 | [wbthomason/packer.nvim](https://github.com/wbthomason/packer.nvim) | Package manager
 
 ## Syntax
+| Name  | Description |
+| :---: | --- |
 | [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) | Syntax highlighter
 
 ## Completion
+| Name  | Description |
+| :---: | --- |
 | [tamago324/nlsp-settings.nvim]() | 
 | [williamboman/nvim-lsp-installer]() | 
 | [hrsh7th/nvim-cmp]() | 
@@ -19,6 +23,8 @@
 | [saadparwaiz1/cmp_luasnip]() | 
 | [github/copilot.vim]() |]() | 
 ## Tools
+| Name  | Description |
+| :---: | --- |
 | [numToStr/Comment.nvim]() | 
 | [folke/which-key.nvim]() | 
 | [nvim-telescope/telescope.nvim]() | 
@@ -26,6 +32,8 @@
 | [nvim-telescope/telescope-fzf-native.nvim]() | 
 | [akinsho/toggleterm.nvim]() | 
 ## Appearance
+| Name  | Description |
+| :---: | --- |
 | [lukas-reineke/indent-blankline.nvim]() | 
 | [kyazdani42/nvim-tree.lua]() | 
 | [kyazdani42/nvim-web-devicons]() | 
