@@ -7,7 +7,7 @@ Command | Action | Description
 `<leader>c` | Close Buffer
 `<leader>e` | Open file explorer
 `<leader>h` | Turn off highlight
-`<leader>b` | +Buffers commands | 
+`<leader>b` | +Buffers Commands | 
 `~b` | Preview buffer
 `~e` | Pick buffer to close |
 `~j` | Jump to |
@@ -30,13 +30,13 @@ Command | Action | Description
 `~c` | Checkout commit
 `~C` | Checkout commit(for current file)
 `~d` | Git Diff
-`<leader>p` | +Packer commands |
+`<leader>p` | +Packer Commands |
 `~c` | Compile
 `~i` | Install
 `~s` | Sync
 `~S` | Status
 `~u` | Update
-`<leader>s` | +Telescope search |
+`<leader>s` | +Telescope Search |
 `~c` | Colorscheme
 `~b` | Checkout branch
 `~f` | Find File
@@ -64,7 +64,9 @@ _**Window resize**_
 _**Tab switch buffer**_
 `<S-h>` | go to left buffer
 `<S-l>` | go to right buffer
+||
 `<C-t>` | open floating terminal
+`<C-\>` | toggle Integrated terminal
 `<C-s>` | save file
 
 ### Insert mode
