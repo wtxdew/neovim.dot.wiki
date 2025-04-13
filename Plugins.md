@@ -1,3 +1,6 @@
+>[!Caution]
+>this page is deprecation, please refer to https://github.com/wtxdew/neovim.dot/blob/master/lua/plugins/plugins.lua
+
 ## Package Manager
 | Name  | Description |
 | :---: | --- |
